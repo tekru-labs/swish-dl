@@ -1,0 +1,35 @@
+{
+  "name": "swish-dl",
+  "version": "1.0.0",
+  "description": "CLI tool to download SwissTransfer files with resume support",
+  "main": "index.js",
+  "bin": {
+    "swish-dl": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "swisstransfer",
+    "swish",
+    "download",
+    "cli",
+    "resume"
+  ],
+  "homepage": "https://github.com/tekru-labs/swish-dl#readme",
+  "bugs": {
+    "url": "https://github.com/tekru-labs/swish-dl/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tekru-labs/swish-dl.git"
+  },
+  "dependencies": {
+    "cli-progress": "^3.12.0",
+    "commander": "^12.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
